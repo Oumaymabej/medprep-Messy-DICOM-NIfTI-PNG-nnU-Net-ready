@@ -10,7 +10,8 @@ Messy **DICOM/NIfTI/PNG → nnU-Net-ready** converter.
   - `imagesTr/caseid_0000.nii.gz`, `imagesTr/caseid_0001.nii.gz`, ...
   - `labelsTr/caseid.nii.gz` (if a label is available)
 - Writes `dataset.json` and `processing_manifest.csv`
-
+!!!! medprep treats one folder = one case
+if your data is composed of volume-*.nii files, you need to stage each volume-*.nii into its own folder and  Labels need to be mirrored by case id
 ## Install
 
 ```bash
